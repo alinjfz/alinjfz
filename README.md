@@ -12,11 +12,25 @@
 
 ## About Me
 
-ML Engineer based in London with an MSc in Artificial Intelligence and Adaptive Systems from the University of Sussex. I build end-to-end machine learning systems, from data pipelines and model training to deployment and monitoring. My research focused on reinforcement learning, specifically asymmetric forgetting in dual-value RL architectures for non-stationary environments.
+ML Engineer based in London with an MSc in Artificial Intelligence and Adaptive Systems from the University of Sussex. I build applied AI and machine-learning systems—from data and model experiments to usable developer and product experiences. My research focused on reinforcement learning, specifically asymmetric forgetting in dual-value RL architectures for non-stationary environments.
 
-Previously a Software Engineer at MedAll, where I delivered production features on a medical learning platform serving a high-traffic user base. I bring both research depth and production engineering discipline to everything I build.
+Previously the sole Frontend Developer at MedAll, where I owned the frontend and most product-interface design for a medical learning platform. I bring both research depth and production engineering discipline to everything I build.
 
 Currently exploring: **MCP (Model Context Protocol) for ML operations** · **Multi-agent systems with LangGraph**
+
+<br/>
+
+## CV at a Glance
+
+| Evidence | What it means for a hiring team |
+| --- | --- |
+| **MSc AI, University of Sussex (2025)** | Research-led ML foundation, including a PyTorch reinforcement-learning dissertation. |
+| **Production product delivery** | Sole Frontend Developer at MedAll (2020–2022): owned frontend delivery and most UI/UX design for a medical-learning product. |
+| **Hackathon result** | **3rd place, 39 teams / 150 participants** at Hack Night London (Tessl, May 2026) for [CareerMentorGraph](https://github.com/alinjfz/CareerMentorGraph), built solo in one evening. |
+| **Problems I have solved** | Trustworthy PDF question answering with citations; explainable graph-based career planning; no-code ML workflows; local-first AI tools and health-product prototypes. |
+| **Best technical evidence** | [LocalDocRAG](https://github.com/alinjfz/LocalDocRAG) · [CareerMentorGraph](https://github.com/alinjfz/CareerMentorGraph) · [Crop Yield Forecasting](https://github.com/alinjfz/crop-yield-forecasting-mlp-pytorch) · [Asymmetric Forgetting RL](https://github.com/alinjfz/asymmetric-forgetting-rl) |
+
+**Recruiter quick links:** [LinkedIn](https://linkedin.com/in/ali-najafzadeh) · [Email](mailto:njfz.ali@gmail.com) · [Featured repositories](#featured-projects)
 
 <br/>
 
