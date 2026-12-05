@@ -30,8 +30,6 @@ Currently exploring: **MCP (Model Context Protocol) for ML operations** · **Mul
 | **Problems I have solved** | Trustworthy PDF question answering with citations; explainable graph-based career planning; no-code ML workflows; local-first AI tools and health-product prototypes. |
 | **Best technical evidence** | [LocalDocRAG](https://github.com/alinjfz/LocalDocRAG) · [CareerMentorGraph](https://github.com/alinjfz/CareerMentorGraph) · [Crop Yield Forecasting](https://github.com/alinjfz/crop-yield-forecasting-mlp-pytorch) · [Asymmetric Forgetting RL](https://github.com/alinjfz/asymmetric-forgetting-rl) |
 
-**Recruiter quick links:** [LinkedIn](https://linkedin.com/in/ali-najafzadeh) · [Email](mailto:njfz.ali@gmail.com) · [Featured repositories](#featured-projects)
-
 <br/>
 
 ## What I Work With
