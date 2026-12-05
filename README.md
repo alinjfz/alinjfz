@@ -144,12 +144,3 @@ Developed a dual-value RL model separating reward and punishment learning signal
 📜 **CS50: Introduction to Computer Science** — Harvard University
 
 <br/>
-
----
-
-<p align="center">
-  <i>Open to ML Engineer, AI Engineer, and LLM/Agentic AI roles in London.</i>
-</p>
-<p align="center">
-  <i>If you're looking for someone who builds production AI systems, not just notebooks, let's talk.</i>
-</p>
