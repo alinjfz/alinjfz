@@ -20,18 +20,6 @@ Currently exploring: **MCP (Model Context Protocol) for ML operations** · **Mul
 
 <br/>
 
-## CV at a Glance
-
-| Evidence | What it means for a hiring team |
-| --- | --- |
-| **MSc AI, University of Sussex (2025)** | Research-led ML foundation, including a PyTorch reinforcement-learning dissertation. |
-| **Production product delivery** | Sole Frontend Developer at MedAll (2020–2022): owned frontend delivery and most UI/UX design for a medical-learning product. |
-| **Hackathon result** | **3rd place, 39 teams / 150 participants** at Hack Night London (Tessl, May 2026) for [CareerMentorGraph](https://github.com/alinjfz/CareerMentorGraph), built solo in one evening. |
-| **Problems I have solved** | Trustworthy PDF question answering with citations; explainable graph-based career planning; no-code ML workflows; local-first AI tools and health-product prototypes. |
-| **Best technical evidence** | [LocalDocRAG](https://github.com/alinjfz/LocalDocRAG) · [CareerMentorGraph](https://github.com/alinjfz/CareerMentorGraph) · [Crop Yield Forecasting](https://github.com/alinjfz/crop-yield-forecasting-mlp-pytorch) · [Asymmetric Forgetting RL](https://github.com/alinjfz/asymmetric-forgetting-rl) |
-
-<br/>
-
 ## What I Work With
 
 **Machine Learning & AI**
