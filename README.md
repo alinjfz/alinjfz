@@ -2,14 +2,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=30&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=600&lines=Machine+Learning+Engineer;MSc+AI+%7C+University+of+Sussex;Building+Production+AI+Systems;Reinforcement+Learning+Researcher" alt="Typing SVG" />
 </h1>
 
-<p align="center">
-  <a href="https://linkedin.com/in/ali-najafzadeh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  
-  <img src="https://komarev.com/ghpvc/?username=alinjfz&style=for-the-badge&color=3B82F6" />
-</p>
-
-<br/>
-
 ## About Me
 
 ML Engineer based in London with an MSc in Artificial Intelligence and Adaptive Systems from the University of Sussex. I build applied AI and machine-learning systems—from data and model experiments to usable developer and product experiences. My research focused on reinforcement learning, specifically asymmetric forgetting in dual-value RL architectures for non-stationary environments.
@@ -17,7 +9,6 @@ ML Engineer based in London with an MSc in Artificial Intelligence and Adaptive 
 Previously the sole Frontend Developer at MedAll, where I owned the frontend and most product-interface design for a medical learning platform. I bring both research depth and production engineering discipline to everything I build.
 
 Currently exploring: **MCP (Model Context Protocol) for ML operations** · **Multi-agent systems with LangGraph**
-
 <br/>
 
 ## What I Work With
