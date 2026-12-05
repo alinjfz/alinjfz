@@ -145,14 +145,6 @@ Developed a dual-value RL model separating reward and punishment learning signal
 
 <br/>
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=alinjfz&theme=github-dark-blue&hide_border=true&background=0D1117&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6" width="48%" />
-</p>
-
-<br/>
-
 ---
 
 <p align="center">
