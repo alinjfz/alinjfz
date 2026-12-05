@@ -3,7 +3,6 @@
 </h1>
 
 ## About Me
-
 ML Engineer based in London with an MSc in Artificial Intelligence and Adaptive Systems from the University of Sussex. I build applied AI and machine-learning systems—from data and model experiments to usable developer and product experiences. My research focused on reinforcement learning, specifically asymmetric forgetting in dual-value RL architectures for non-stationary environments.
 
 Previously the sole Frontend Developer at MedAll, where I owned the frontend and most product-interface design for a medical learning platform. I bring both research depth and production engineering discipline to everything I build.
